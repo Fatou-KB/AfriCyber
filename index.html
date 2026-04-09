@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AfriCyber — Cybersécurité & Réseaux Mobiles en Afrique</title>
+
+  <!-- On importe les polices depuis Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Syne:wght@400;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"/>
+
+  <!-- On relie notre fichier CSS -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+  <!-- CURSEUR PERSONNALISÉ : deux cercles qui suivent la souris -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="#hero" class="nav-logo">Afri<span>Cyber</span></a>
+
+    <ul class="nav-links">
+      <li><a href="#reseaux">Réseaux</a></li>
+      <li><a href="#menaces">Menaces</a></li>
+      <li><a href="#fiveg">5G</a></li>
+      <li><a href="#solutions">Solutions</a></li>
+      <li><a href="#quiz">Quiz</a></li>
+    </ul>
+  </nav>
+
+
+  <!-- SECTION HERO -->
+  <section id="hero">
+
+    <!-- Le canvas = zone où JS dessine les particules animées -->
+    <canvas id="hero-canvas"></canvas>
+
+    <div class="hero-content">
+      <div class="hero-label">Cybersécurité · Réseaux Mobiles · Afrique</div>
+
+      <h1 class="hero-title">
+        <span class="gold">Afri</span><span class="cyan">Cyber</span>
+      </h1>
+
+      <p class="hero-sub">
+        À l'intersection de la connectivité africaine et de la cybersécurité moderne.
+        Explorer les réseaux, comprendre les menaces, bâtir un avenir numérique sécurisé.
+      </p>
+
+      <div class="hero-btns">
+        <a href="#reseaux" class="btn btn-gold">Explorer</a>
+        <a href="#quiz" class="btn btn-outline">Tester mes connaissances</a>
+      </div>
+    </div>
+
+    <!-- Petite flèche animée en bas -->
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+
+  </section>
+
+
+  <!-- BARRE DE STATS -->
+  <div id="stats">
+
+    <div class="stat-item">
+      <div class="stat-num" data-target="600">0<span>M+</span></div>
+      <div class="stat-label">Abonnés mobiles en Afrique</div>
+    </div>
+
+    <div class="stat-item">
+      <div class="stat-num" data-target="48">0<span>%</span></div>
+      <div class="stat-label">Cyberattaques visant l'Afrique en hausse</div>
+    </div>
+
+    <div class="stat-item">
+      <div class="stat-num" data-target="6">0<span>Mds$</span></div>
+      <div class="stat-label">Pertes dues à la cybercriminalité / an</div>
+    </div>
+
+    <div class="stat-item">
+      <div class="stat-num" data-target="2030">~<span></span></div>
+      <div class="stat-label">Objectif couverture 5G Sénégal</div>
+    </div>
+
+  </div>
+
+
+  <!-- SECTION RÉSEAUX MOBILES -->
+  <section id="reseaux">
+
+    <div class="section-label"> — Évolution</div>
+    <h2 class="section-title">Les Réseaux Mobiles<br>en Afrique</h2>
+    <div class="divider"></div>
+    <p class="section-desc">
+      Du premier appel GSM aux promesses ultra-rapides de la 5G,
+      l'Afrique a vécu une transformation numérique unique au monde.
+    </p>
+
+    <!-- TIMELINE -->
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-gen">1990s — 2G GSM</div>
+        <div class="timeline-title">L'ère de la voix & du SMS</div>
+        <div class="timeline-desc">
+          Première adoption massive du téléphone mobile en Afrique.
+          La voix devient accessible à des millions de personnes sans ligne fixe.
+          Orange, Tigo, Expresso font leur entrée au Sénégal.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot" style="border-color:var(--gold2)"></div>
+        <div class="timeline-gen">2000s — 3G</div>
+        <div class="timeline-title">L'Internet mobile arrive</div>
+        <div class="timeline-desc">
+          Naissance de l'Internet mobile. Les Africains sautent les infrastructures fixes
+          et passent directement au mobile. Révolution des usages économiques et sociaux.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot" style="border-color:var(--cyan)"></div>
+        <div class="timeline-gen">2010s — 4G LTE</div>
+        <div class="timeline-title">Mobile Money & économie numérique</div>
+        <div class="timeline-desc">
+          Explosion du Mobile Money (Orange Money, Wave, Free Money).
+          La 4G propulse le streaming, les startups fintech et l'économie numérique africaine.
+          Dakar devient un hub tech continental.
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot" style="border-color:var(--green)"></div>
+        <div class="timeline-gen">2020s — 5G</div>
+        <div class="timeline-title">La 5G : un enjeu stratégique</div>
+        <div class="timeline-desc">
+          Déploiement progressif de la 5G en Afrique du Sud, Nigeria, Kenya.
+          Le Sénégal se prépare avec une vision numérique 2025-2030.
+          Vitesse, IoT, villes connectées — mais aussi nouveaux risques de sécurité.
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Sous-section Mobile Money -->
+    <div style="margin-top:4rem">
+      <div class="section-label"> Mobile Money au Sénégal</div>
+      <h3 style="font-size:1.3rem; font-weight:700; margin:0.5rem 0 0.3rem">
+        L'argent mobile révolutionne l'économie
+      </h3>
+    </div>
+
+    <!-- 3 cartes Mobile Money -->
+    <div class="mobile-money">
+
+      <div class="mm-card">
+        <div class="mm-icon">🌊</div>
+        <div class="mm-title">Wave</div>
+        <div class="mm-text">
+          Première licorne africaine en 2021. Plus de 7 millions d'utilisateurs
+          actifs au Sénégal avec des frais quasi nuls. Disrupteur majeur du secteur.
+        </div>
+      </div>
+
+      <div class="mm-card">
+        <div class="mm-icon">🟠</div>
+        <div class="mm-title">Orange Money</div>
+        <div class="mm-text">
+          Pionnier historique du mobile money au Sénégal.
+          Réseau d'agents capillaire dans tout le pays, y compris en zone rurale.
+        </div>
+      </div>
+
+      <div class="mm-card">
+        <div class="mm-icon">📱</div>
+        <div class="mm-title">Free Money & autres</div>
+        <div class="mm-text">
+          Montée en puissance des acteurs alternatifs.
+          La concurrence bénéficie aux utilisateurs avec des coûts en baisse
+          et des services innovants.
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- SECTION MENACES -->
+  <section id="menaces">
+
+    <div class="section-label"> — Cyber-menaces</div>
+    <h2 class="section-title">Les Menaces qui Pèsent<br>sur l'Afrique</h2>
+    <div class="divider"></div>
+    <p class="section-desc">
+      L'Afrique est devenue une cible prioritaire pour les cybercriminels.
+      Comprendre ces menaces est la première étape pour s'en protéger.
+    </p>
+
+    <!-- Grille de 6 cartes de menaces -->
+    <div class="threats-grid">
+
+      <div class="threat-card">
+        <div class="threat-icon">🎣</div>
+        <span class="threat-level level-high">ÉLEVÉ</span>
+        <div class="threat-title">Phishing & Ingénierie Sociale</div>
+        <div class="threat-text">
+          Faux sites bancaires, SMS frauduleux (smishing), emails piégés.
+          La 1ère menace au Sénégal. Cible particulièrement les utilisateurs de Mobile Money.
+        </div>
+      </div>
+
+      <div class="threat-card">
+        <div class="threat-icon">🔒</div>
+        <span class="threat-level level-high">ÉLEVÉ</span>
+        <div class="threat-title">Ransomware</div>
+        <div class="threat-text">
+          Logiciels malveillants qui chiffrent les données des entreprises et administrations.
+          Les hôpitaux et services publics africains sont des cibles croissantes.
+        </div>
+      </div>
+
+      <div class="threat-card">
+        <div class="threat-icon">📡</div>
+        <span class="threat-level level-high">ÉLEVÉ</span>
+        <div class="threat-title">Attaques sur réseaux mobiles</div>
+        <div class="threat-text">
+          SS7 hijacking, SIM swapping, interception de communications.
+          Les failles des protocoles 2G/3G encore utilisés exposent des millions d'utilisateurs.
+        </div>
+      </div>
+
+      <div class="threat-card">
+        <div class="threat-icon">💸</div>
+        <span class="threat-level level-high">ÉLEVÉ</span>
+        <div class="threat-title">Fraude au Mobile Money</div>
+        <div class="threat-text">
+          Usurpation de numéros, faux agents, arnaques aux transferts.
+          Avec des milliards de FCFA transitant quotidiennement, c'est une cible de premier choix.
+        </div>
+      </div>
+
+      <div class="threat-card">
+        <div class="threat-icon">🏛️</div>
+        <span class="threat-level level-med">MOYEN</span>
+        <div class="threat-title">Cyberespionnage & APT</div>
+        <div class="threat-text">
+          Groupes organisés ciblant les gouvernements et les entreprises africaines.
+          Souvent sponsorisés par des États étrangers.
+        </div>
+      </div>
+
+      <div class="threat-card">
+        <div class="threat-icon">⚡</div>
+        <span class="threat-level level-med">MOYEN</span>
+        <div class="threat-title">Attaques DDoS</div>
+        <div class="threat-text">
+          Saturation des serveurs de banques, d'opérateurs télécoms et de sites gouvernementaux.
+          Particulièrement impactantes avec les infrastructures limitées.
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- SECTION 5G -->
+  <section id="fiveg">
+
+    <!-- Colonne gauche : texte et specs -->
+    <div>
+      <div class="section-label"> — 5G & Sécurité</div>
+      <h2 class="section-title">La 5G :<br>Révolution & Risques</h2>
+      <div class="divider"></div>
+      <p class="section-desc">
+        La 5G promet des vitesses révolutionnaires et l'Internet des objets massif.
+        Mais cette hyper-connectivité crée aussi une surface d'attaque sans précédent.
+      </p>
+
+      <!-- 4 specs en grille 2x2 -->
+      <div class="fiveg-specs">
+        <div class="spec-box">
+          <div class="spec-val">20 Gb/s</div>
+          <div class="spec-key">Vitesse max</div>
+        </div>
+        <div class="spec-box">
+          <div class="spec-val">1ms</div>
+          <div class="spec-key">Latence</div>
+        </div>
+        <div class="spec-box">
+          <div class="spec-val">1M/km²</div>
+          <div class="spec-key">Appareils IoT</div>
+        </div>
+        <div class="spec-box">
+          <div class="spec-val">100x</div>
+          <div class="spec-key">+ rapide que 4G</div>
+        </div>
+      </div>
+
+      <div style="margin-top:2.5rem">
+        <p style="color:var(--muted); font-size:0.9rem; line-height:1.8">
+          ⚠️ <strong style="color:var(--gold2)">Nouveaux vecteurs d'attaque 5G :</strong><br>
+          Network Slicing vulnérabilités · Exposition des API · Attaques sur le core réseau virtualisé
+          · Risques sur les équipements non-certifiés · Surface IoT massive
+        </p>
+      </div>
+    </div>
+
+    <!-- Colonne droite : animation canvas -->
+    <div class="fiveg-visual">
+      <canvas id="fiveg-canvas"></canvas>
+    </div>
+
+  </section>
+
+
+  <!-- SECTION SOLUTIONS -->
+  <section id="solutions">
+
+    <div class="section-label"> — Solutions</div>
+    <h2 class="section-title">Vers un Cyberespace<br>Africain Sécurisé</h2>
+    <div class="divider"></div>
+    <p class="section-desc">
+      Institutions, lois, technologies et bonnes pratiques :
+      l'écosystème africain de cybersécurité se structure.
+    </p>
+
+    <div class="solutions-grid">
+
+      <div class="sol-card">
+        <div class="sol-icon-wrap">🏢</div>
+        <div>
+          <div class="sol-title">CERT-SN — Centre d'Alerte Sénégalais</div>
+          <div class="sol-text">
+            Le Computer Emergency Response Team du Sénégal surveille les menaces,
+            coordonne les réponses aux incidents et sensibilise les acteurs publics et privés.
+          </div>
+        </div>
+      </div>
+
+      <div class="sol-card">
+        <div class="sol-icon-wrap">📜</div>
+        <div>
+          <div class="sol-title">Code du Numérique Sénégalais</div>
+          <div class="sol-text">
+            Cadre juridique moderne. Répression de la cybercriminalité,
+            protection des données personnelles et régulation des acteurs numériques.
+          </div>
+        </div>
+      </div>
+
+      <div class="sol-card">
+        <div class="sol-icon-wrap">🔐</div>
+        <div>
+          <div class="sol-title">Chiffrement de bout en bout</div>
+          <div class="sol-text">
+            Adoption du protocole TLS 1.3, VPN d'entreprise, chiffrement des données mobiles.
+            Protection des communications sur les réseaux mobiles vulnérables.
+          </div>
+        </div>
+      </div>
+
+      <div class="sol-card">
+        <div class="sol-icon-wrap">🎓</div>
+        <div>
+          <div class="sol-title">Formation & Sensibilisation</div>
+          <div class="sol-text">
+            ESMT, ESP Dakar, universités : développement des compétences cyber.
+            Programmes nationaux de sensibilisation sur le phishing et les bonnes pratiques.
+          </div>
+        </div>
+      </div>
+
+      <div class="sol-card">
+        <div class="sol-icon-wrap">🤝</div>
+        <div>
+          <div class="sol-title">Coopération Régionale — UA & CEDEAO</div>
+          <div class="sol-text">
+            Convention de l'Union Africaine sur la cybersécurité (Malabo).
+            Partage de renseignements sur les menaces entre États membres.
+          </div>
+        </div>
+      </div>
+
+      <div class="sol-card">
+        <div class="sol-icon-wrap">📱</div>
+        <div>
+          <div class="sol-title">Authentification Multi-Facteurs</div>
+          <div class="sol-text">
+            Déploiement du 2FA sur les plateformes de Mobile Money et services bancaires mobiles.
+            Réduction significative des fraudes par usurpation d'identité.
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- SECTION QUIZ -->
+  <section id="quiz">
+
+    <div class="section-label"> — Quiz </div>
+    <h2 class="section-title">Teste tes Connaissances</h2>
+    <div class="divider" style="margin:1rem auto;"></div>
+    <p class="section-desc" style="margin:0 auto; text-align:center">
+      6 questions sur la cybersécurité et les réseaux mobiles en Afrique
+    </p>
+
+    <div class="quiz-box">
+
+      <!-- Barre de progression -->
+      <div class="quiz-progress-bar">
+        <div class="quiz-progress-fill" id="quizProgress" style="width:0%"></div>
+      </div>
+
+      <!-- Zone de la question -->
+      <div id="quizMain">
+        <div class="quiz-q-num" id="quizNum">QUESTION 1 / 6</div>
+        <div class="quiz-question" id="quizQ"></div>
+        <div class="quiz-options" id="quizOpts"></div>
+        <div class="quiz-feedback" id="quizFeedback"></div>
+        <button class="quiz-next" id="quizNext" onclick="nextQuestion()">
+          Question suivante →
+        </button>
+      </div>
+
+      <!-- Zone résultat -->
+      <div class="quiz-result" id="quizResult">
+        <div style="font-size:1.1rem; font-weight:700; margin-bottom:0.5rem">Résultat Final</div>
+        <div class="result-score" id="resultScore"></div>
+        <div class="result-msg" id="resultMsg"></div>
+        <button class="quiz-restart" onclick="restartQuiz()">Recommencer le Quiz</button>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">Afri<span>Cyber</span></div>
+    <div class="footer-text"> FK · Systèmes Télécommunications & Réseaux </div>
+    <div class="footer-tag">Sénégal 🇸🇳 · <span>2024</span></div>
+  </footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
